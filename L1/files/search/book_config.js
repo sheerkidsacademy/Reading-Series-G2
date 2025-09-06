@@ -1,0 +1,1 @@
+var textForPages =["TomBagTomBagLEVEL01READINGSERIES","Tomhasabigredbag.Hetakesittoschool.","Inthebagisabook.Inthebagisapen.","\u201cDoyouwanttoread?\u201dasksTom.\u201cYes,Ido,\u201dsaysAnn.","TomandAnnreadthebook.Theysmileandclap.","TThhaannkk\u2728Greatjob!YoufinishedLevel01!\u2728\u2728Greatjob!YoufinishedLevel01!\u2728","BagBookReadClapRedPenWantSchoolWORDS"]
